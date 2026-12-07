@@ -33,3 +33,6 @@ build/
 
 # Logs
 *.log
+
+# Graphify code map (local, regenerate with `graphify extract . --code-only`)
+graphify-out/

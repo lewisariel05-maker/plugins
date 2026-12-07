@@ -188,6 +188,17 @@ plugins/
 └── ...
 ```
 
+## Code map (Graphify)
+
+Claude Code sessions in this repo use a [Graphify](https://github.com/graphify-labs/graphify) code map instead of grepping. The graph lives in `graphify-out/`, which is gitignored, so build it locally:
+
+```bash
+uv tool install graphifyy
+graphify extract . --code-only   # local AST only, no API key
+```
+
+After changing code, refresh it with `graphify update .` (or rerun the extract command). The hooks in `.claude/settings.json` are soft nudges and do nothing if `graphify` is not installed.
+
 ## License
 
 MIT
